@@ -7,7 +7,7 @@ namespace TSJIPPY\LIBRARY;
  * Description:          This plugin adds the possibility to scan book from pictures and add them to the library
  * Version:              10.9.0
  * Author:               Ewald Harmsen
- * AuthorURI:            harmseninnigeria.nl
+ * AuthorURI:            harmsenopmissie.nl
  * Requires at least:    7.2
  * Requires PHP:         8.3
  * Plugin URI:           https://github.com/Tsjippy/library
